@@ -2,6 +2,8 @@
 
 **Don't just find the mistake. Understand the mind behind it.**
 
+**▶ Try it live: https://23f2004336.github.io/misconception-xray/** (free, no sign-up)
+
 Most maths checkers tell a student *that* an answer is wrong. Misconception X-Ray finds the exact
 line where the reasoning broke, names the hidden belief that caused it, proves with numbers the
 student can play with that the belief is false, and then works out whether it was a one-off slip
